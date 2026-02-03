@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cow
+  description: cow
+  annotations:
+    backstage.io/kubernetes-id: cow
+    backstage.io/kubernetes-namespace: default
+    github.com/project-slug: rdeknijf/cow
+spec:
+  type: service
+  lifecycle: production
+  owner: guests
